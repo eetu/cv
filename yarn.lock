@@ -697,14 +697,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rollup/plugin-typescript@npm:^12.3.1":
-  version: 12.3.1
-  resolution: "@rollup/plugin-typescript@npm:12.3.1"
+"@rollup/plugin-typescript@npm:^12.4.0":
+  version: 12.4.0
+  resolution: "@rollup/plugin-typescript@npm:12.4.0"
   dependencies:
-    "@rollup/pluginutils": "npm:^5.1.0"
+    "@rollup/pluginutils": "npm:^5.6.0"
     resolve: "npm:^1.22.1"
   peerDependencies:
-    rollup: ^2.14.0||^3.0.0||^4.0.0
+    rollup: ^2.14.0||^3.0.0||^4.0.0||^5.0.0
     tslib: "*"
     typescript: ">=3.7.0"
   peerDependenciesMeta:
@@ -712,7 +712,7 @@ __metadata:
       optional: true
     tslib:
       optional: true
-  checksum: 10/ac980233f10285ec4fdf0dfced8e82f1cdddcfac220cb2c7cc1f4bc7326eac438a6f687d4fe5a422293b2ea7a9ac2ff84d4633784d5f783875c36029fc41e86e
+  checksum: 10/d803fa09d7c76b7ff433aa90a8c58d55ceb869e18ab2caedba3ef2bda40b90060e4f9324a6e73e1f885811d8f9cac692b9c747156f4896a3d71ec3f97d7f8eaf
   languageName: node
   linkType: hard
 
@@ -732,19 +732,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rollup/pluginutils@npm:^5.1.0":
-  version: 5.1.2
-  resolution: "@rollup/pluginutils@npm:5.1.2"
+"@rollup/pluginutils@npm:^5.6.0":
+  version: 5.6.1
+  resolution: "@rollup/pluginutils@npm:5.6.1"
   dependencies:
     "@types/estree": "npm:^1.0.0"
     estree-walker: "npm:^2.0.2"
-    picomatch: "npm:^2.3.1"
+    picomatch: "npm:^4.0.4"
   peerDependencies:
-    rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0
+    rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0||^5.0.0
   peerDependenciesMeta:
     rollup:
       optional: true
-  checksum: 10/cc1fe3285ab48915a6535ab2f0c90dc511bd3e63143f8e9994bb036c6c5071fd14d641cff6c89a7fde6a4faa85227d4e2cf46ee36b7d962099e0b9e4c9b8a4b0
+  checksum: 10/31a10ee3d937e712772647c8503415d3f08ed92e3b0a4176850b93049cc952ad38c9609beb79b89ad2dfd58b465ad1a251b95177f74902688bb2545b68625af6
   languageName: node
   linkType: hard
 
@@ -2023,7 +2023,7 @@ __metadata:
     "@rollup/plugin-node-resolve": "npm:^16.0.3"
     "@rollup/plugin-replace": "npm:^6.0.3"
     "@rollup/plugin-terser": "npm:^1.0.2"
-    "@rollup/plugin-typescript": "npm:^12.3.1"
+    "@rollup/plugin-typescript": "npm:^12.4.0"
     eslint: "npm:^9.39.2"
     eslint-config: "https://github.com/eetu/eslint-config#1.0.0"
     lit: "npm:^3.3.3"
@@ -4696,6 +4696,13 @@ __metadata:
   version: 4.0.3
   resolution: "picomatch@npm:4.0.3"
   checksum: 10/57b99055f40b16798f2802916d9c17e9744e620a0db136554af01d19598b96e45e2f00014c91d1b8b13874b80caa8c295b3d589a3f72373ec4aaf54baa5962d5
+  languageName: node
+  linkType: hard
+
+"picomatch@npm:^4.0.4":
+  version: 4.0.7
+  resolution: "picomatch@npm:4.0.7"
+  checksum: 10/66e1df34bc39c72fa3756be4069f7887ea3e35e94bba1c3f6167763007698cb04b8a0a365161d186fda6e9571a2d3efb606b2966eb6a7dea6252911224dc2f48
   languageName: node
   linkType: hard
 
