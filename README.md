@@ -1,22 +1,17 @@
 # CV
 
-Curriculumn vitae project that renders cv JSON-file into html page using LIT web components.
+Renders a CV from a JSON file as a web page, using [Lit](https://lit.dev) web components.
 
 ![CV Screenshot](docs/.assets/cv.png)
 
 ## Development
 
 ```bash
-# Copy example data
-cp data/cv.example.json data/cv.json
+yarn install
+cp data/cv.example.json data/cv.json   # start from the example, then edit it
+yarn build:watch                       # rebuild on change
+yarn serve                             # in another terminal
 ```
 
-```bash
-# Build in watch mode
-yarn build:watch
-```
-
-```bash
-# Serve built bundle
-yarn serve
-```
+Git ignores `data/cv.json` and any `data/cv_*.json`, so your own details stay out of the
+repository.
