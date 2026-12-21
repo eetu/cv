@@ -42,7 +42,7 @@ const RAW_RUNTIME_STATE =
           ["prettier", "npm:3.10.2"],\
           ["prettier-config", "virtual:7c7d06dfd2fc9183cd4c3cb7319b526bdf05190a3e953ffa59b079011100c347676b8521c44d29e3da0c8d70d1937308cb2c24674a4f09326a30a70f617832a9#https://github.com/eetu/prettier-config.git#commit=d89e3c0d41054a0726df24d297e1fe1129639db6"],\
           ["rimraf", "npm:6.1.4"],\
-          ["rollup", "npm:4.70.2"],\
+          ["rollup", "npm:5.0.2"],\
           ["rollup-plugin-filesize", "npm:10.0.0"],\
           ["serve", "npm:14.2.8"],\
           ["tslib", "npm:2.9.1"],\
@@ -821,7 +821,7 @@ const RAW_RUNTIME_STATE =
           ["deepmerge", "npm:4.3.1"],\
           ["is-module", "npm:1.0.0"],\
           ["resolve", "patch:resolve@npm%3A1.22.3#optional!builtin<compat/resolve>::version=1.22.3&hash=c3c19d"],\
-          ["rollup", "npm:4.70.2"]\
+          ["rollup", "npm:5.0.2"]\
         ],\
         "packagePeers": [\
           "@types/rollup",\
@@ -845,7 +845,7 @@ const RAW_RUNTIME_STATE =
           ["@rollup/pluginutils", "virtual:7698a2f730c31dfb6d12cc19c9987124dd28dede2cf864fab2a170bbb4955996bf6513aff768f1cb2e0b1d727295599f5b5c59a3d9b56259323476a44e5bae35#npm:5.6.1"],\
           ["@types/rollup", null],\
           ["magic-string", "npm:0.30.12"],\
-          ["rollup", "npm:4.70.2"]\
+          ["rollup", "npm:5.0.2"]\
         ],\
         "packagePeers": [\
           "@types/rollup",\
@@ -867,7 +867,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@rollup/plugin-terser", "virtual:7c7d06dfd2fc9183cd4c3cb7319b526bdf05190a3e953ffa59b079011100c347676b8521c44d29e3da0c8d70d1937308cb2c24674a4f09326a30a70f617832a9#npm:1.1.0"],\
           ["@types/rollup", null],\
-          ["rollup", "npm:4.70.2"],\
+          ["rollup", "npm:5.0.2"],\
           ["serialize-javascript", "npm:7.0.4"],\
           ["smob", "npm:1.5.0"],\
           ["terser", "npm:5.51.2"]\
@@ -896,7 +896,7 @@ const RAW_RUNTIME_STATE =
           ["@types/tslib", null],\
           ["@types/typescript", null],\
           ["resolve", "patch:resolve@npm%3A1.22.3#optional!builtin<compat/resolve>::version=1.22.3&hash=c3c19d"],\
-          ["rollup", "npm:4.70.2"],\
+          ["rollup", "npm:5.0.2"],\
           ["tslib", "npm:2.9.1"],\
           ["typescript", "patch:typescript@npm%3A6.0.3#optional!builtin<compat/typescript>::version=6.0.3&hash=5786d5"]\
         ],\
@@ -927,7 +927,7 @@ const RAW_RUNTIME_STATE =
           ["@types/rollup", null],\
           ["estree-walker", "npm:2.0.2"],\
           ["picomatch", "npm:4.0.7"],\
-          ["rollup", "npm:4.70.2"]\
+          ["rollup", "npm:5.0.2"]\
         ],\
         "packagePeers": [\
           "@types/rollup",\
@@ -937,235 +937,235 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@rollup/rollup-android-arm-eabi", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-android-arm-eabi-npm-4.70.2-f2b2eee1be/node_modules/@rollup/rollup-android-arm-eabi/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-android-arm-eabi-npm-5.0.2-fe53df0c30/node_modules/@rollup/rollup-android-arm-eabi/",\
         "packageDependencies": [\
-          ["@rollup/rollup-android-arm-eabi", "npm:4.70.2"]\
+          ["@rollup/rollup-android-arm-eabi", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-android-arm64", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-android-arm64-npm-4.70.2-4826d9ec7b/node_modules/@rollup/rollup-android-arm64/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-android-arm64-npm-5.0.2-67073de5ad/node_modules/@rollup/rollup-android-arm64/",\
         "packageDependencies": [\
-          ["@rollup/rollup-android-arm64", "npm:4.70.2"]\
+          ["@rollup/rollup-android-arm64", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-android-x64", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-android-x64-npm-4.70.2-9aef59dc5f/node_modules/@rollup/rollup-android-x64/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-android-x64-npm-5.0.2-d66363bede/node_modules/@rollup/rollup-android-x64/",\
         "packageDependencies": [\
-          ["@rollup/rollup-android-x64", "npm:4.70.2"]\
+          ["@rollup/rollup-android-x64", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-darwin-arm64", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-darwin-arm64-npm-4.70.2-b101cc2c84/node_modules/@rollup/rollup-darwin-arm64/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-darwin-arm64-npm-5.0.2-e5f61d5f87/node_modules/@rollup/rollup-darwin-arm64/",\
         "packageDependencies": [\
-          ["@rollup/rollup-darwin-arm64", "npm:4.70.2"]\
+          ["@rollup/rollup-darwin-arm64", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-darwin-x64", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-darwin-x64-npm-4.70.2-8435b46879/node_modules/@rollup/rollup-darwin-x64/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-darwin-x64-npm-5.0.2-f294e886fb/node_modules/@rollup/rollup-darwin-x64/",\
         "packageDependencies": [\
-          ["@rollup/rollup-darwin-x64", "npm:4.70.2"]\
+          ["@rollup/rollup-darwin-x64", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-freebsd-arm64", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-freebsd-arm64-npm-4.70.2-34aa589161/node_modules/@rollup/rollup-freebsd-arm64/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-freebsd-arm64-npm-5.0.2-a625c5014f/node_modules/@rollup/rollup-freebsd-arm64/",\
         "packageDependencies": [\
-          ["@rollup/rollup-freebsd-arm64", "npm:4.70.2"]\
+          ["@rollup/rollup-freebsd-arm64", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-freebsd-x64", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-freebsd-x64-npm-4.70.2-0ed18067f4/node_modules/@rollup/rollup-freebsd-x64/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-freebsd-x64-npm-5.0.2-fcb92fef61/node_modules/@rollup/rollup-freebsd-x64/",\
         "packageDependencies": [\
-          ["@rollup/rollup-freebsd-x64", "npm:4.70.2"]\
+          ["@rollup/rollup-freebsd-x64", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-linux-arm-gnueabihf", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-arm-gnueabihf-npm-4.70.2-fd4ad8a6b2/node_modules/@rollup/rollup-linux-arm-gnueabihf/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-arm-gnueabihf-npm-5.0.2-a91f95ec73/node_modules/@rollup/rollup-linux-arm-gnueabihf/",\
         "packageDependencies": [\
-          ["@rollup/rollup-linux-arm-gnueabihf", "npm:4.70.2"]\
+          ["@rollup/rollup-linux-arm-gnueabihf", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-linux-arm-musleabihf", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-arm-musleabihf-npm-4.70.2-3a32b8aa1f/node_modules/@rollup/rollup-linux-arm-musleabihf/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-arm-musleabihf-npm-5.0.2-c3798b6a8b/node_modules/@rollup/rollup-linux-arm-musleabihf/",\
         "packageDependencies": [\
-          ["@rollup/rollup-linux-arm-musleabihf", "npm:4.70.2"]\
+          ["@rollup/rollup-linux-arm-musleabihf", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-linux-arm64-gnu", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-arm64-gnu-npm-4.70.2-dc0e16f408/node_modules/@rollup/rollup-linux-arm64-gnu/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-arm64-gnu-npm-5.0.2-c1de1a1277/node_modules/@rollup/rollup-linux-arm64-gnu/",\
         "packageDependencies": [\
-          ["@rollup/rollup-linux-arm64-gnu", "npm:4.70.2"]\
+          ["@rollup/rollup-linux-arm64-gnu", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-linux-arm64-musl", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-arm64-musl-npm-4.70.2-ba9dd25475/node_modules/@rollup/rollup-linux-arm64-musl/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-arm64-musl-npm-5.0.2-cbccb7d0e3/node_modules/@rollup/rollup-linux-arm64-musl/",\
         "packageDependencies": [\
-          ["@rollup/rollup-linux-arm64-musl", "npm:4.70.2"]\
+          ["@rollup/rollup-linux-arm64-musl", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-linux-loong64-gnu", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-loong64-gnu-npm-4.70.2-a444bde6a8/node_modules/@rollup/rollup-linux-loong64-gnu/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-loong64-gnu-npm-5.0.2-b03eec4f16/node_modules/@rollup/rollup-linux-loong64-gnu/",\
         "packageDependencies": [\
-          ["@rollup/rollup-linux-loong64-gnu", "npm:4.70.2"]\
+          ["@rollup/rollup-linux-loong64-gnu", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-linux-loong64-musl", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-loong64-musl-npm-4.70.2-e082271198/node_modules/@rollup/rollup-linux-loong64-musl/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-loong64-musl-npm-5.0.2-25fa554e9b/node_modules/@rollup/rollup-linux-loong64-musl/",\
         "packageDependencies": [\
-          ["@rollup/rollup-linux-loong64-musl", "npm:4.70.2"]\
+          ["@rollup/rollup-linux-loong64-musl", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-linux-ppc64-gnu", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-ppc64-gnu-npm-4.70.2-1ac82e2e51/node_modules/@rollup/rollup-linux-ppc64-gnu/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-ppc64-gnu-npm-5.0.2-7104052a47/node_modules/@rollup/rollup-linux-ppc64-gnu/",\
         "packageDependencies": [\
-          ["@rollup/rollup-linux-ppc64-gnu", "npm:4.70.2"]\
+          ["@rollup/rollup-linux-ppc64-gnu", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-linux-ppc64-musl", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-ppc64-musl-npm-4.70.2-97e80d5f7e/node_modules/@rollup/rollup-linux-ppc64-musl/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-ppc64-musl-npm-5.0.2-3c7d20181c/node_modules/@rollup/rollup-linux-ppc64-musl/",\
         "packageDependencies": [\
-          ["@rollup/rollup-linux-ppc64-musl", "npm:4.70.2"]\
+          ["@rollup/rollup-linux-ppc64-musl", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-linux-riscv64-gnu", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-riscv64-gnu-npm-4.70.2-77409a290b/node_modules/@rollup/rollup-linux-riscv64-gnu/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-riscv64-gnu-npm-5.0.2-0fe46febcb/node_modules/@rollup/rollup-linux-riscv64-gnu/",\
         "packageDependencies": [\
-          ["@rollup/rollup-linux-riscv64-gnu", "npm:4.70.2"]\
+          ["@rollup/rollup-linux-riscv64-gnu", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-linux-riscv64-musl", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-riscv64-musl-npm-4.70.2-681d132858/node_modules/@rollup/rollup-linux-riscv64-musl/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-riscv64-musl-npm-5.0.2-ddb11e3e6d/node_modules/@rollup/rollup-linux-riscv64-musl/",\
         "packageDependencies": [\
-          ["@rollup/rollup-linux-riscv64-musl", "npm:4.70.2"]\
+          ["@rollup/rollup-linux-riscv64-musl", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-linux-s390x-gnu", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-s390x-gnu-npm-4.70.2-b946b45c65/node_modules/@rollup/rollup-linux-s390x-gnu/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-s390x-gnu-npm-5.0.2-9a9a18697c/node_modules/@rollup/rollup-linux-s390x-gnu/",\
         "packageDependencies": [\
-          ["@rollup/rollup-linux-s390x-gnu", "npm:4.70.2"]\
+          ["@rollup/rollup-linux-s390x-gnu", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-linux-x64-gnu", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-x64-gnu-npm-4.70.2-488c1c2d91/node_modules/@rollup/rollup-linux-x64-gnu/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-x64-gnu-npm-5.0.2-569ae50dd5/node_modules/@rollup/rollup-linux-x64-gnu/",\
         "packageDependencies": [\
-          ["@rollup/rollup-linux-x64-gnu", "npm:4.70.2"]\
+          ["@rollup/rollup-linux-x64-gnu", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-linux-x64-musl", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-x64-musl-npm-4.70.2-c460e2b7e8/node_modules/@rollup/rollup-linux-x64-musl/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-linux-x64-musl-npm-5.0.2-70f3112909/node_modules/@rollup/rollup-linux-x64-musl/",\
         "packageDependencies": [\
-          ["@rollup/rollup-linux-x64-musl", "npm:4.70.2"]\
+          ["@rollup/rollup-linux-x64-musl", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-openbsd-x64", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-openbsd-x64-npm-4.70.2-a527cbca7f/node_modules/@rollup/rollup-openbsd-x64/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-openbsd-x64-npm-5.0.2-3729f6e32e/node_modules/@rollup/rollup-openbsd-x64/",\
         "packageDependencies": [\
-          ["@rollup/rollup-openbsd-x64", "npm:4.70.2"]\
+          ["@rollup/rollup-openbsd-x64", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-openharmony-arm64", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-openharmony-arm64-npm-4.70.2-7b8b241de3/node_modules/@rollup/rollup-openharmony-arm64/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-openharmony-arm64-npm-5.0.2-aa56ae8c87/node_modules/@rollup/rollup-openharmony-arm64/",\
         "packageDependencies": [\
-          ["@rollup/rollup-openharmony-arm64", "npm:4.70.2"]\
+          ["@rollup/rollup-openharmony-arm64", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-win32-arm64-msvc", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-win32-arm64-msvc-npm-4.70.2-72953290d2/node_modules/@rollup/rollup-win32-arm64-msvc/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-win32-arm64-msvc-npm-5.0.2-2ec0aae80a/node_modules/@rollup/rollup-win32-arm64-msvc/",\
         "packageDependencies": [\
-          ["@rollup/rollup-win32-arm64-msvc", "npm:4.70.2"]\
+          ["@rollup/rollup-win32-arm64-msvc", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-win32-ia32-msvc", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-win32-ia32-msvc-npm-4.70.2-14933304fe/node_modules/@rollup/rollup-win32-ia32-msvc/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-win32-ia32-msvc-npm-5.0.2-5c55e795ca/node_modules/@rollup/rollup-win32-ia32-msvc/",\
         "packageDependencies": [\
-          ["@rollup/rollup-win32-ia32-msvc", "npm:4.70.2"]\
+          ["@rollup/rollup-win32-ia32-msvc", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-win32-x64-gnu", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-win32-x64-gnu-npm-4.70.2-8ed91d482c/node_modules/@rollup/rollup-win32-x64-gnu/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-win32-x64-gnu-npm-5.0.2-b4e16479ca/node_modules/@rollup/rollup-win32-x64-gnu/",\
         "packageDependencies": [\
-          ["@rollup/rollup-win32-x64-gnu", "npm:4.70.2"]\
+          ["@rollup/rollup-win32-x64-gnu", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@rollup/rollup-win32-x64-msvc", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/unplugged/@rollup-rollup-win32-x64-msvc-npm-4.70.2-68cb057b45/node_modules/@rollup/rollup-win32-x64-msvc/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/unplugged/@rollup-rollup-win32-x64-msvc-npm-5.0.2-89cfdb7cab/node_modules/@rollup/rollup-win32-x64-msvc/",\
         "packageDependencies": [\
-          ["@rollup/rollup-win32-x64-msvc", "npm:4.70.2"]\
+          ["@rollup/rollup-win32-x64-msvc", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -1246,13 +1246,6 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/@types-estree-npm-1.0.1-4c9469c165-f252569c00.zip/node_modules/@types/estree/",\
         "packageDependencies": [\
           ["@types/estree", "npm:1.0.1"]\
-        ],\
-        "linkType": "HARD"\
-      }],\
-      ["npm:1.0.11", {\
-        "packageLocation": "./.yarn/cache/@types-estree-npm-1.0.11-a8dcc0f4f8-eebcef06c9.zip/node_modules/@types/estree/",\
-        "packageDependencies": [\
-          ["@types/estree", "npm:1.0.11"]\
         ],\
         "linkType": "HARD"\
       }],\
@@ -2573,7 +2566,7 @@ const RAW_RUNTIME_STATE =
           ["prettier", "npm:3.10.2"],\
           ["prettier-config", "virtual:7c7d06dfd2fc9183cd4c3cb7319b526bdf05190a3e953ffa59b079011100c347676b8521c44d29e3da0c8d70d1937308cb2c24674a4f09326a30a70f617832a9#https://github.com/eetu/prettier-config.git#commit=d89e3c0d41054a0726df24d297e1fe1129639db6"],\
           ["rimraf", "npm:6.1.4"],\
-          ["rollup", "npm:4.70.2"],\
+          ["rollup", "npm:5.0.2"],\
           ["rollup-plugin-filesize", "npm:10.0.0"],\
           ["serve", "npm:14.2.8"],\
           ["tslib", "npm:2.9.1"],\
@@ -3628,16 +3621,6 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/fs.realpath-npm-1.0.0-c8f05d8126-e703107c28.zip/node_modules/fs.realpath/",\
         "packageDependencies": [\
           ["fs.realpath", "npm:1.0.0"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
-    ["fsevents", [\
-      ["patch:fsevents@npm%3A2.3.2#optional!builtin<compat/fsevents>::version=2.3.2&hash=df0bf1", {\
-        "packageLocation": "./.yarn/unplugged/fsevents-patch-19706e7e35/node_modules/fsevents/",\
-        "packageDependencies": [\
-          ["fsevents", "patch:fsevents@npm%3A2.3.2#optional!builtin<compat/fsevents>::version=2.3.2&hash=df0bf1"],\
-          ["node-gyp", "npm:9.3.1"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -5159,23 +5142,6 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["node-gyp", [\
-      ["npm:9.3.1", {\
-        "packageLocation": "./.yarn/unplugged/node-gyp-npm-9.3.1-43540bab9c/node_modules/node-gyp/",\
-        "packageDependencies": [\
-          ["env-paths", "npm:2.2.1"],\
-          ["glob", "npm:7.2.3"],\
-          ["graceful-fs", "npm:4.2.11"],\
-          ["make-fetch-happen", "npm:10.2.1"],\
-          ["node-gyp", "npm:9.3.1"],\
-          ["nopt", "npm:6.0.0"],\
-          ["npmlog", "npm:6.0.2"],\
-          ["rimraf", "npm:3.0.2"],\
-          ["semver", "npm:7.5.1"],\
-          ["tar", "npm:6.1.15"],\
-          ["which", "npm:2.0.2"]\
-        ],\
-        "linkType": "HARD"\
-      }],\
       ["npm:9.4.1", {\
         "packageLocation": "./.yarn/unplugged/node-gyp-npm-9.4.1-15a6f0e8e4/node_modules/node-gyp/",\
         "packageDependencies": [\
@@ -5968,38 +5934,36 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["rollup", [\
-      ["npm:4.70.2", {\
-        "packageLocation": "./.yarn/cache/rollup-npm-4.70.2-77218b88ec-d84f0a8b40.zip/node_modules/rollup/",\
+      ["npm:5.0.2", {\
+        "packageLocation": "./.yarn/cache/rollup-npm-5.0.2-ddda9033c6-da0ab879f2.zip/node_modules/rollup/",\
         "packageDependencies": [\
-          ["@rollup/rollup-android-arm-eabi", "npm:4.70.2"],\
-          ["@rollup/rollup-android-arm64", "npm:4.70.2"],\
-          ["@rollup/rollup-android-x64", "npm:4.70.2"],\
-          ["@rollup/rollup-darwin-arm64", "npm:4.70.2"],\
-          ["@rollup/rollup-darwin-x64", "npm:4.70.2"],\
-          ["@rollup/rollup-freebsd-arm64", "npm:4.70.2"],\
-          ["@rollup/rollup-freebsd-x64", "npm:4.70.2"],\
-          ["@rollup/rollup-linux-arm-gnueabihf", "npm:4.70.2"],\
-          ["@rollup/rollup-linux-arm-musleabihf", "npm:4.70.2"],\
-          ["@rollup/rollup-linux-arm64-gnu", "npm:4.70.2"],\
-          ["@rollup/rollup-linux-arm64-musl", "npm:4.70.2"],\
-          ["@rollup/rollup-linux-loong64-gnu", "npm:4.70.2"],\
-          ["@rollup/rollup-linux-loong64-musl", "npm:4.70.2"],\
-          ["@rollup/rollup-linux-ppc64-gnu", "npm:4.70.2"],\
-          ["@rollup/rollup-linux-ppc64-musl", "npm:4.70.2"],\
-          ["@rollup/rollup-linux-riscv64-gnu", "npm:4.70.2"],\
-          ["@rollup/rollup-linux-riscv64-musl", "npm:4.70.2"],\
-          ["@rollup/rollup-linux-s390x-gnu", "npm:4.70.2"],\
-          ["@rollup/rollup-linux-x64-gnu", "npm:4.70.2"],\
-          ["@rollup/rollup-linux-x64-musl", "npm:4.70.2"],\
-          ["@rollup/rollup-openbsd-x64", "npm:4.70.2"],\
-          ["@rollup/rollup-openharmony-arm64", "npm:4.70.2"],\
-          ["@rollup/rollup-win32-arm64-msvc", "npm:4.70.2"],\
-          ["@rollup/rollup-win32-ia32-msvc", "npm:4.70.2"],\
-          ["@rollup/rollup-win32-x64-gnu", "npm:4.70.2"],\
-          ["@rollup/rollup-win32-x64-msvc", "npm:4.70.2"],\
-          ["@types/estree", "npm:1.0.11"],\
-          ["fsevents", "patch:fsevents@npm%3A2.3.2#optional!builtin<compat/fsevents>::version=2.3.2&hash=df0bf1"],\
-          ["rollup", "npm:4.70.2"]\
+          ["@rollup/rollup-android-arm-eabi", "npm:5.0.2"],\
+          ["@rollup/rollup-android-arm64", "npm:5.0.2"],\
+          ["@rollup/rollup-android-x64", "npm:5.0.2"],\
+          ["@rollup/rollup-darwin-arm64", "npm:5.0.2"],\
+          ["@rollup/rollup-darwin-x64", "npm:5.0.2"],\
+          ["@rollup/rollup-freebsd-arm64", "npm:5.0.2"],\
+          ["@rollup/rollup-freebsd-x64", "npm:5.0.2"],\
+          ["@rollup/rollup-linux-arm-gnueabihf", "npm:5.0.2"],\
+          ["@rollup/rollup-linux-arm-musleabihf", "npm:5.0.2"],\
+          ["@rollup/rollup-linux-arm64-gnu", "npm:5.0.2"],\
+          ["@rollup/rollup-linux-arm64-musl", "npm:5.0.2"],\
+          ["@rollup/rollup-linux-loong64-gnu", "npm:5.0.2"],\
+          ["@rollup/rollup-linux-loong64-musl", "npm:5.0.2"],\
+          ["@rollup/rollup-linux-ppc64-gnu", "npm:5.0.2"],\
+          ["@rollup/rollup-linux-ppc64-musl", "npm:5.0.2"],\
+          ["@rollup/rollup-linux-riscv64-gnu", "npm:5.0.2"],\
+          ["@rollup/rollup-linux-riscv64-musl", "npm:5.0.2"],\
+          ["@rollup/rollup-linux-s390x-gnu", "npm:5.0.2"],\
+          ["@rollup/rollup-linux-x64-gnu", "npm:5.0.2"],\
+          ["@rollup/rollup-linux-x64-musl", "npm:5.0.2"],\
+          ["@rollup/rollup-openbsd-x64", "npm:5.0.2"],\
+          ["@rollup/rollup-openharmony-arm64", "npm:5.0.2"],\
+          ["@rollup/rollup-win32-arm64-msvc", "npm:5.0.2"],\
+          ["@rollup/rollup-win32-ia32-msvc", "npm:5.0.2"],\
+          ["@rollup/rollup-win32-x64-gnu", "npm:5.0.2"],\
+          ["@rollup/rollup-win32-x64-msvc", "npm:5.0.2"],\
+          ["rollup", "npm:5.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
