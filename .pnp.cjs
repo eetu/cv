@@ -41,7 +41,7 @@ const RAW_RUNTIME_STATE =
           ["lit-element", "npm:4.2.2"],\
           ["prettier", "npm:3.10.3"],\
           ["prettier-config", "virtual:7c7d06dfd2fc9183cd4c3cb7319b526bdf05190a3e953ffa59b079011100c347676b8521c44d29e3da0c8d70d1937308cb2c24674a4f09326a30a70f617832a9#https://github.com/eetu/prettier-config.git#commit=d89e3c0d41054a0726df24d297e1fe1129639db6"],\
-          ["rimraf", "npm:6.1.4"],\
+          ["rimraf", "npm:6.1.5"],\
           ["rollup", "npm:5.0.2"],\
           ["rollup-plugin-filesize", "npm:10.0.0"],\
           ["serve", "npm:14.2.8"],\
@@ -497,6 +497,13 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/@isaacs-nonrecursive-glob-match-npm-1.1.0-93d6912161-ef0e63803b.zip/node_modules/@isaacs/nonrecursive-glob-match/",\
         "packageDependencies": [\
           ["@isaacs/nonrecursive-glob-match", "npm:1.1.0"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:1.1.9", {\
+        "packageLocation": "./.yarn/cache/@isaacs-nonrecursive-glob-match-npm-1.1.9-04d4a990b3-e1b9a02ee3.zip/node_modules/@isaacs/nonrecursive-glob-match/",\
+        "packageDependencies": [\
+          ["@isaacs/nonrecursive-glob-match", "npm:1.1.9"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -2569,7 +2576,7 @@ const RAW_RUNTIME_STATE =
           ["lit-element", "npm:4.2.2"],\
           ["prettier", "npm:3.10.3"],\
           ["prettier-config", "virtual:7c7d06dfd2fc9183cd4c3cb7319b526bdf05190a3e953ffa59b079011100c347676b8521c44d29e3da0c8d70d1937308cb2c24674a4f09326a30a70f617832a9#https://github.com/eetu/prettier-config.git#commit=d89e3c0d41054a0726df24d297e1fe1129639db6"],\
-          ["rimraf", "npm:6.1.4"],\
+          ["rimraf", "npm:6.1.5"],\
           ["rollup", "npm:5.0.2"],\
           ["rollup-plugin-filesize", "npm:10.0.0"],\
           ["serve", "npm:14.2.8"],\
@@ -3763,13 +3770,12 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["npm:14.0.4", {\
-        "packageLocation": "./.yarn/cache/glob-npm-14.0.4-570b776990-d43e532cc8.zip/node_modules/glob/",\
+      ["npm:15.0.9", {\
+        "packageLocation": "./.yarn/cache/glob-npm-15.0.9-f9be60c028-77dedc25fa.zip/node_modules/glob/",\
         "packageDependencies": [\
-          ["glob", "npm:14.0.4"],\
-          ["minimatch", "npm:11.0.5"],\
-          ["minipass", "npm:7.1.3"],\
-          ["path-scurry", "npm:3.0.0"]\
+          ["glob", "npm:15.0.9"],\
+          ["minimatch", "npm:11.0.20"],\
+          ["path-scurry", "npm:4.1.4"]\
         ],\
         "linkType": "HARD"\
       }],\
@@ -4767,13 +4773,6 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["npm:11.0.1", {\
-        "packageLocation": "./.yarn/cache/lru-cache-npm-11.0.1-636ae10c75-26688a1b2a.zip/node_modules/lru-cache/",\
-        "packageDependencies": [\
-          ["lru-cache", "npm:11.0.1"]\
-        ],\
-        "linkType": "HARD"\
-      }],\
       ["npm:5.1.1", {\
         "packageLocation": "./.yarn/cache/lru-cache-npm-5.1.1-f475882a51-951d2673dc.zip/node_modules/lru-cache/",\
         "packageDependencies": [\
@@ -4911,12 +4910,12 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["minimatch", [\
-      ["npm:11.0.5", {\
-        "packageLocation": "./.yarn/cache/minimatch-npm-11.0.5-ea16d06d87-40df2064d0.zip/node_modules/minimatch/",\
+      ["npm:11.0.20", {\
+        "packageLocation": "./.yarn/cache/minimatch-npm-11.0.20-d3ac6c9b37-42fb7267c9.zip/node_modules/minimatch/",\
         "packageDependencies": [\
-          ["@isaacs/nonrecursive-glob-match", "npm:1.1.0"],\
+          ["@isaacs/nonrecursive-glob-match", "npm:1.1.9"],\
           ["brace-expansion", "npm:5.0.12"],\
-          ["minimatch", "npm:11.0.5"]\
+          ["minimatch", "npm:11.0.20"]\
         ],\
         "linkType": "HARD"\
       }],\
@@ -4991,13 +4990,6 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/minipass-npm-7.1.2-3a5327d36d-c25f0ee819.zip/node_modules/minipass/",\
         "packageDependencies": [\
           ["minipass", "npm:7.1.2"]\
-        ],\
-        "linkType": "HARD"\
-      }],\
-      ["npm:7.1.3", {\
-        "packageLocation": "./.yarn/cache/minipass-npm-7.1.3-b73a16498d-175e4d5e20.zip/node_modules/minipass/",\
-        "packageDependencies": [\
-          ["minipass", "npm:7.1.3"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -5559,12 +5551,10 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["npm:3.0.0", {\
-        "packageLocation": "./.yarn/cache/path-scurry-npm-3.0.0-f3b9fa0e0d-2b70c2ddf6.zip/node_modules/path-scurry/",\
+      ["npm:4.1.4", {\
+        "packageLocation": "./.yarn/cache/path-scurry-npm-4.1.4-140ec4c0fd-ecf9266044.zip/node_modules/path-scurry/",\
         "packageDependencies": [\
-          ["lru-cache", "npm:11.0.1"],\
-          ["minipass", "npm:7.1.2"],\
-          ["path-scurry", "npm:3.0.0"]\
+          ["path-scurry", "npm:4.1.4"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -5927,12 +5917,12 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["npm:6.1.4", {\
-        "packageLocation": "./.yarn/cache/rimraf-npm-6.1.4-9805c86c63-0d32a62467.zip/node_modules/rimraf/",\
+      ["npm:6.1.5", {\
+        "packageLocation": "./.yarn/cache/rimraf-npm-6.1.5-8099028e1c-1e236fc1ba.zip/node_modules/rimraf/",\
         "packageDependencies": [\
-          ["glob", "npm:14.0.4"],\
+          ["glob", "npm:15.0.9"],\
           ["package-json-from-dist", "npm:1.0.1"],\
-          ["rimraf", "npm:6.1.4"]\
+          ["rimraf", "npm:6.1.5"]\
         ],\
         "linkType": "HARD"\
       }]\
